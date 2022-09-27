@@ -1,3 +1,3 @@
-* [Home](./Home.md "Home Page")  
+* [Home](./Home "Home Page")  
 * Quick Starts  
-  * [Getting Started](./Getting%20Started.md "Getting Started")  
+  * [Getting Started](./Getting-Started "Getting Started")  
